@@ -131,7 +131,7 @@ class TransformerDecoder(nn.Module):
                 plot= False
             
             
-            output,ws,self_map,cross_map, memory = layer(output, memory, tgt_mask=tgt_mask,
+            output,ws,self_map,cross_map, memory_ = layer(output, memory, tgt_mask=tgt_mask,
                            memory_mask=memory_mask,
                            tgt_key_padding_mask=tgt_key_padding_mask,
                            memory_key_padding_mask=memory_key_padding_mask,

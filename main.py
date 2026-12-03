@@ -30,7 +30,7 @@ def main(cfg):
         
     if cfg.get('load_from', None) and os.path.exists(cfg.load_from):        
         neck.load_state_dict(torch.load(cfg.load_from)["neck"])
-        head.load_state_dict(torch.load(cfg.load_from)["evaluator"])
+        head.load_state_dict(torch.load(cfg.load_from)["head"])
     
     # loss function
     mse = nn.MSELoss()

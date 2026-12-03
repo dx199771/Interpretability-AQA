@@ -37,11 +37,11 @@ head = "weighted"
 # query number
 q_number = 136
 # variange for initilize query
-query_var = 5
+query_var = 3
 # positional embedding method ["query_pe","query_memory_pe","no"]
 pe = "query_pe" 
 att_loss = True
-dino_loss = True
+dino_loss = False
 max_len = 136
 
 num_layers = 2
